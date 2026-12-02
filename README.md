@@ -54,4 +54,11 @@ Sistem reservasi hotel butik mewah (*Luxury Hospitality & Boutique Stays*) berba
    - Database `dbhotel` sudah otomatis tersedia, atau import file `database.sql` ke MySQL.
    - Konfigurasi database dapat dicek di `koneksi.php`.
 
+ 3. **Menjalankan Proyek**:
+   - Buka browser dan akses: `http://localhost/reservasi-hotel/`
+   - Portal Admin: `http://localhost/reservasi-hotel/admin/login.php`
+   - Kredensial Admin Default:
+     - **Username**: `admin`
+     - **Password**: `admin123`
+
 
